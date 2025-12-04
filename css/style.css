@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html,body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+    flex-direction: column;
+    padding: 50px 0px;
+}
+
+h1{
+    font-size: 4vw;
+    font-weight: bolder;
+    -webkit-text-stroke: 1px black;
+    margin-bottom: 10px;
+}
+
+p{
+    width: 600px;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 30px;
+}
+
+span{
+    color: red;
+}
+
+.span2{
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.263),
+    rgba(255, 0, 0, 0.263),
+    rgba(255, 0, 0, 0.263),
+    rgba(255, 0, 0, 0.263),
+    rgba(255, 0, 0, 0.263);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.span3{
+    color: rgb(11, 11, 11);
+}
+
+.span4{
+    color: green;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.span5{
+    color: blue;
+    font-family: serif;
+}
